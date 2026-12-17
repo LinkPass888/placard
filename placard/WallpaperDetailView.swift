@@ -152,7 +152,7 @@ private struct WallpaperHero: View {
                         .foregroundStyle(.white)
                         .padding(.horizontal, 11)
                         .padding(.vertical, 7)
-                        .glassEffect(.regular, in: .capsule)
+                        .placardGlass(in: .capsule)
                         .padding(14)
                 }
             }
@@ -182,7 +182,7 @@ private struct InstallBar: View {
             Button(action: onInstall) {
                 InstallButtonLabel(state: state)
             }
-            .buttonStyle(.glassProminent)
+            .placardProminentButton()
             .controlSize(.large)
             .disabled(state.isWorking)
             .overlay {

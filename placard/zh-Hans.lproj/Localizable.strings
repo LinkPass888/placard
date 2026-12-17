@@ -119,3 +119,23 @@
 "Unable to prepare the App Group cache. It must be empty and writable." = "无法准备 App Group 缓存目录。该目录必须为空且可写。";
 
 "iOS/iPadOS 26.0 or later" = "iOS/iPadOS 26.0 或更高版本";
+
+"Settings" = "设置";
+"Exploit" = "漏洞";
+"Sandbox Exploit" = "沙盒漏洞";
+"Supported Systems" = "支持系统";
+"iOS/iPadOS 15.0 – 27.3" = "iOS/iPadOS 15.0 – 27.3";
+"hotd0g works without an App Group; worse_query requires a provisioning profile that includes one." = "hotd0g 不需要 App Group；worse_query 需要包含 App Group 的描述文件。";
+"hotd0g Token" = "hotd0g 令牌";
+"Paste hotd0g tokens here, one per line" = "在此粘贴 hotd0g 令牌，每行一个";
+"Import Tokens" = "导入令牌";
+"Paste from Clipboard" = "从剪贴板粘贴";
+"Clear Tokens" = "清除令牌";
+"Active Tokens" = "生效中的令牌";
+"Tokens issued by the blobswap helper app let Placard open the covered paths without the hotd0g XPC chain." = "blobswap 助手应用签发的令牌可让 Placard 直接访问令牌覆盖的路径，无需经过 hotd0g 的 XPC 调用链。";
+"Tokens imported." = "令牌已导入。";
+"No valid tokens were found." = "没有找到有效的令牌。";
+"Clipboard is empty." = "剪贴板为空。";
+"Tokens cleared." = "令牌已清除。";
+"hotd0g could not grant access: %@" = "hotd0g 无法授权访问：%@";
+"Credits" = "致谢";

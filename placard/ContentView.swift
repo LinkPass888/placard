@@ -28,6 +28,13 @@ private extension UIDocumentPickerViewController {
 
 @main
 struct PlacardApp: App {
+    init() {
+        let paths = SandboxTokenStore.consumeSavedTokens()
+        if !paths.isEmpty {
+            NSLog("[Placard] consumed sandbox tokens for: %@", paths.joined(separator: ", "))
+        }
+    }
+
     var body: some Scene {
         WindowGroup {
             if SystemCompatibility.isSupported {
@@ -91,6 +98,7 @@ struct WallpaperBrowserView: View {
     @State private var loadedCollection: WallpaperCollection?
     @State private var isImportingPackage = false
     @State private var importCoordinator = InstallCoordinator()
+    @State private var isShowingSettings = false
 
     init(catalog: WallpaperCatalog = .live) {
         self.catalog = catalog
@@ -139,6 +147,13 @@ struct WallpaperBrowserView: View {
             .overlay { unavailableOverlay }
             .navigationTitle(collection.title)
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Settings", systemImage: "gearshape") {
+                        isShowingSettings = true
+                    }
+                    .labelStyle(.iconOnly)
+                }
+
                 ToolbarItem(placement: .principal) {
                     Picker("Wallpaper Source", selection: $collection) {
                         ForEach(WallpaperCollection.allCases) { collection in
@@ -170,6 +185,7 @@ struct WallpaperBrowserView: View {
                 }
             }
             .onChange(of: sortOrder) { _, _ in applyOrder() }
+            .sheet(isPresented: $isShowingSettings) { PlacardSettingsView() }
             .searchable(text: $query, prompt: "Search")
             .refreshable { await refresh() }
             .task(id: collection) { await loadIfNeeded(collection) }
@@ -216,7 +232,7 @@ struct WallpaperBrowserView: View {
                     ProgressView(importCoordinator.state.message)
                         .padding(.horizontal, 20)
                         .padding(.vertical, 14)
-                        .glassEffect(.regular, in: .rect(cornerRadius: 18))
+                        .placardGlass(in: .rect(cornerRadius: 18))
                 }
             }
         }
@@ -340,7 +356,7 @@ struct CustomWallpaperView: View {
                     ProgressView("Importing…")
                         .padding(.horizontal, 20)
                         .padding(.vertical, 14)
-                        .glassEffect(.regular, in: .rect(cornerRadius: 18))
+                        .placardGlass(in: .rect(cornerRadius: 18))
                 }
             }
         }
@@ -395,7 +411,7 @@ struct CustomWallpaperView: View {
             Divider().padding(.leading, 16)
             donationRow
         }
-        .glassEffect(.regular, in: .rect(cornerRadius: 22))
+        .placardGlass(in: .rect(cornerRadius: 22))
     }
 
     private var developerRow: some View {

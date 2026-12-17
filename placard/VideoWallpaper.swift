@@ -690,7 +690,7 @@ struct VideoWallpaperDetailView: View {
                 )
                 .frame(maxWidth: .infinity)
             }
-            .buttonStyle(.glassProminent)
+            .placardProminentButton()
             .controlSize(.large)
             .disabled(installer.state.isWorking)
 
