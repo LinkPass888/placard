@@ -60,6 +60,27 @@ struct PlacardSettingsView: View {
                 }
 
 
+                Section {
+                    Link(destination: URL(string: "https://github.com/LinkPass888")!) {
+                        HStack(spacing: 12) {
+                            Image("LinkPassAvatar")
+                                .resizable()
+                                .scaledToFill()
+                                .frame(width: 36, height: 36)
+                                .clipShape(.circle)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("LinkPass888")
+                                    .foregroundStyle(.primary)
+                                Text("github.com/LinkPass888")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                } header: {
+                    Text("Developer")
+                }
+
                 Section("Credits") {
                     Link(destination: URL(string: "https://github.com/lostfnm/hotd0g")!) {
                         Label("lostfnm / hotd0g", systemImage: "link")

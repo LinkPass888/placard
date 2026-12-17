@@ -431,7 +431,6 @@ struct CustomWallpaperView: View {
             HStack(spacing: 0) {
                 developerSocialLink("X", image: "SocialX", url: "https://x.com/Frs0n_")
                 developerSocialLink("GitHub", image: "SocialGitHub", url: "https://github.com/frs0n")
-                developerSocialLink("LinkPass888 GitHub", image: "SocialGitHub", url: "https://github.com/LinkPass888")
                 developerSocialLink("抖音", image: "SocialDouyin", url: "https://v.douyin.com/jIfvCCHjwFE")
             }
         }
