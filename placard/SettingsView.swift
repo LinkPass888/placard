@@ -31,21 +31,10 @@ struct PlacardSettingsView: View {
                 }
 
                 Section {
-                    TextEditor(text: $tokenInput)
+                    TextField("Paste hotd0g token", text: $tokenInput)
                         .font(.caption.monospaced())
-                        .frame(minHeight: 88)
                         .autocorrectionDisabled()
                         .textInputAutocapitalization(.never)
-                        .overlay(alignment: .topLeading) {
-                            if tokenInput.isEmpty {
-                                Text("Paste hotd0g tokens here, one per line")
-                                    .font(.caption.monospaced())
-                                    .foregroundStyle(.tertiary)
-                                    .padding(.top, 8)
-                                    .padding(.leading, 5)
-                                    .allowsHitTesting(false)
-                            }
-                        }
                     Button {
                         importTokens(tokenInput)
                     } label: {
@@ -70,15 +59,6 @@ struct PlacardSettingsView: View {
                     Text("Tokens issued by the blobswap helper app let Placard open the covered paths without the hotd0g XPC chain.")
                 }
 
-                if !tokenPaths.isEmpty {
-                    Section("Active Tokens") {
-                        ForEach(tokenPaths, id: \.self) { path in
-                            Text(path)
-                                .font(.caption.monospaced())
-                                .foregroundStyle(.secondary)
-                        }
-                    }
-                }
 
                 Section("Credits") {
                     Link(destination: URL(string: "https://github.com/lostfnm/hotd0g")!) {

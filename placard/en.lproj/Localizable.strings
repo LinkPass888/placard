@@ -127,7 +127,7 @@
 "iOS/iPadOS 15.0 – 27.3" = "iOS/iPadOS 15.0 – 27.3";
 "hotd0g works without an App Group; worse_query requires a provisioning profile that includes one." = "hotd0g works without an App Group; worse_query requires a provisioning profile that includes one.";
 "hotd0g Token" = "hotd0g Token";
-"Paste hotd0g tokens here, one per line" = "Paste hotd0g tokens here, one per line";
+"Paste hotd0g token" = "Paste hotd0g token";
 "Import Tokens" = "Import Tokens";
 "Paste from Clipboard" = "Paste from Clipboard";
 "Clear Tokens" = "Clear Tokens";
