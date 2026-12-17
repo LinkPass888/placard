@@ -118,7 +118,7 @@
 
 "Unable to prepare the App Group cache. It must be empty and writable." = "无法准备 App Group 缓存目录。该目录必须为空且可写。";
 
-"iOS/iPadOS 26.0 or later" = "iOS/iPadOS 26.0 或更高版本";
+"iOS/iPadOS 26.0 – 27.2" = "iOS/iPadOS 26.0 – 27.2";
 
 "Settings" = "设置";
 "Exploit" = "漏洞";
