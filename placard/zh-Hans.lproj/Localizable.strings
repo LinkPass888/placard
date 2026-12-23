@@ -138,4 +138,5 @@
 "Clipboard is empty." = "剪贴板为空。";
 "Tokens cleared." = "令牌已清除。";
 "hotd0g could not grant access: %@" = "hotd0g 无法授权访问：%@";
+"The depth effect could not be prepared, so the wallpaper was not installed." = "无法准备景深效果，壁纸未安装。";
 "Credits" = "致谢";

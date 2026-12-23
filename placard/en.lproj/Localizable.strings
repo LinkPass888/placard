@@ -138,4 +138,5 @@
 "Clipboard is empty." = "Clipboard is empty.";
 "Tokens cleared." = "Tokens cleared.";
 "hotd0g could not grant access: %@" = "hotd0g could not grant access: %@";
+"The depth effect could not be prepared, so the wallpaper was not installed." = "The depth effect could not be prepared, so the wallpaper was not installed.";
 "Credits" = "Credits";
